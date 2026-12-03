@@ -1,0 +1,19 @@
+{
+  "U": 0,
+  "attempted": 0,
+  "check_revision": null,
+  "checked": 0,
+  "cohort_id": "hour-20261203T00Z",
+  "commitment": "finalized",
+  "eligible": 0,
+  "h": 1,
+  "method": "getMultipleAccounts",
+  "provider": "Solana mainnet public",
+  "request_at": null,
+  "response_at": null,
+  "revision": "hour-20261203T00Z-1-500-baseline_above-r1-057c28704a030f60",
+  "rows": {},
+  "slot": null,
+  "status": "no_eligible_rows",
+  "strategy": "First ten eligible addresses in byte order"
+}

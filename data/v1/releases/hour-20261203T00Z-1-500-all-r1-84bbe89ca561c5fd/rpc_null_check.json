@@ -1,0 +1,20 @@
+{
+  "U": 0,
+  "attempted": 0,
+  "check_revision": "hour-20261203T00Z-1-500-all-r1",
+  "checked": 0,
+  "cohort_id": "hour-20261203T00Z",
+  "commitment": "finalized",
+  "eligible": 0,
+  "h": 1,
+  "membership_sha": "88c19fda747b066a00100454cbc127832439be7be05bca452d62099ac1af8138",
+  "method": "getMultipleAccounts",
+  "provider": "Solana mainnet public",
+  "request_at": null,
+  "response_at": null,
+  "revision": "hour-20261203T00Z-1-500-all-r1-84bbe89ca561c5fd",
+  "rows": {},
+  "slot": null,
+  "status": "no_eligible_rows",
+  "strategy": "First ten eligible addresses in byte order"
+}

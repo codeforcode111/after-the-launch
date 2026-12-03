@@ -1,0 +1,116 @@
+{
+  "body_sha256": "865d07889c41c17f576107ae0e8d0dba0929937defb9cd280ce5b5bfc4cb3c1c",
+  "error_class": null,
+  "field_path": "data[].attributes.reserve_in_usd",
+  "http_status": 200,
+  "id": 8,
+  "kind": "multi",
+  "provider": "gt-keyless",
+  "readings": [
+    {
+      "address": "2Cm37UWoHwqsbjK4vRPqD4y45go7sd1bXGUxAMsufLDN",
+      "read_status": "ok",
+      "reserve_usd": 234.2642
+    },
+    {
+      "address": "3e1iPvJTs6o4SfC3L92tVP7zLYEkdtDRyBVH9tsx3ooq",
+      "read_status": "ok",
+      "reserve_usd": 2833.91
+    },
+    {
+      "address": "55egtsV5KmLjr9cv68EXKZdDrSzXd4z4rxzT17kMoMdD",
+      "read_status": "ok",
+      "reserve_usd": 1534.6194
+    },
+    {
+      "address": "6zps1pverKHG7mnPWnfuBgYkQekarTCNnNs2V6PNtWbo",
+      "read_status": "ok",
+      "reserve_usd": 803.3623
+    },
+    {
+      "address": "7ouYrUBoQtDhz5pX3zJbexScmh7QH86H47ZhqrcAVctS",
+      "read_status": "ok",
+      "reserve_usd": 1421.2036
+    },
+    {
+      "address": "8zng7U9t6eCwoJfHFvmutJrkAnafBvoeMqve7gz8XVQx",
+      "read_status": "ok",
+      "reserve_usd": 1535.6634
+    },
+    {
+      "address": "9wm1C4pJPiJEihQ8uasxSB57eb6Bm7VCV87D2U98n88p",
+      "read_status": "ok",
+      "reserve_usd": 25.0007
+    },
+    {
+      "address": "C5eMmfxWaFLq6oA4gqNviR6E8QBnhFcHnPWLEoHpaaXB",
+      "read_status": "ok",
+      "reserve_usd": 2474.9395
+    },
+    {
+      "address": "CCt2zTXLh3j6tHAv69HaduKsrBqxuL63otfxRyGnTfzG",
+      "read_status": "ok",
+      "reserve_usd": 196.0164
+    },
+    {
+      "address": "CaLFhYHmJb5RThPPCE7q86nPX6ChsMuebC6Yz51s2MiT",
+      "read_status": "ok",
+      "reserve_usd": 1260.5933
+    },
+    {
+      "address": "Dn3fpCorB9mBC2YDg93QXn4eqgQdAcJvPX9gfoADJq6w",
+      "read_status": "ok",
+      "reserve_usd": 0.002517174224
+    },
+    {
+      "address": "EL9tUYspLRxqn8QMzPuFf7ueVbL3u838yeEbATTwM4h5",
+      "read_status": "ok",
+      "reserve_usd": 1954.7012
+    },
+    {
+      "address": "EiUXkwDgEqTjvGirGXLGjkYxri9pGbNU4WNbmERA15hj",
+      "read_status": "ok",
+      "reserve_usd": 1541.8445
+    },
+    {
+      "address": "FVHCjdpELZ9F14VD2vhttba2yafNTx7dis4yTZ7pvXdR",
+      "read_status": "ok",
+      "reserve_usd": 2400.6495
+    },
+    {
+      "address": "FgyP5KcfoQiiMrVqDUj9gVUsPSRGuUSr4bZ8XGHcU2Bx",
+      "read_status": "ok",
+      "reserve_usd": 1909.8169
+    },
+    {
+      "address": "FsYjzKvwwfgLbUfokkmwG1tFRLfURt9rXHMoaRJtGgGz",
+      "read_status": "ok",
+      "reserve_usd": 1533.61
+    },
+    {
+      "address": "G9aEvyay1fAsfALZXDcCyExzbiJ8UfL9iemeTSSpHT8o",
+      "read_status": "ok",
+      "reserve_usd": 1819.8253
+    },
+    {
+      "address": "GVzECA5cCQndhhHjjSwTp3BUkRhmCP1of9GYDvhbtJ8x",
+      "read_status": "ok",
+      "reserve_usd": 1358.8124
+    },
+    {
+      "address": "GqYEVziKnUqfLRmhJMMWCZN5AcGXH36nzL9tR1Ju7v8q",
+      "read_status": "ok",
+      "reserve_usd": 2852.7988
+    },
+    {
+      "address": "HWaQBrzBsEG2H3wtsqWf3yyZwzedjfH6XsDVXkGukZsz",
+      "read_status": "ok",
+      "reserve_usd": 5842.6521
+    }
+  ],
+  "request_at": "2026-12-03T06:01:11.081080+00:00",
+  "requested_n": 20,
+  "response_at": "2026-12-03T06:01:11.478931+00:00",
+  "returned_n": 20,
+  "sanitized_url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/2Cm37UWoHwqsbjK4vRPqD4y45go7sd1bXGUxAMsufLDN,3e1iPvJTs6o4SfC3L92tVP7zLYEkdtDRyBVH9tsx3ooq,55egtsV5KmLjr9cv68EXKZdDrSzXd4z4rxzT17kMoMdD,6zps1pverKHG7mnPWnfuBgYkQekarTCNnNs2V6PNtWbo,7ouYrUBoQtDhz5pX3zJbexScmh7QH86H47ZhqrcAVctS,8zng7U9t6eCwoJfHFvmutJrkAnafBvoeMqve7gz8XVQx,9wm1C4pJPiJEihQ8uasxSB57eb6Bm7VCV87D2U98n88p,C5eMmfxWaFLq6oA4gqNviR6E8QBnhFcHnPWLEoHpaaXB,CCt2zTXLh3j6tHAv69HaduKsrBqxuL63otfxRyGnTfzG,CaLFhYHmJb5RThPPCE7q86nPX6ChsMuebC6Yz51s2MiT,Dn3fpCorB9mBC2YDg93QXn4eqgQdAcJvPX9gfoADJq6w,EL9tUYspLRxqn8QMzPuFf7ueVbL3u838yeEbATTwM4h5,EiUXkwDgEqTjvGirGXLGjkYxri9pGbNU4WNbmERA15hj,FVHCjdpELZ9F14VD2vhttba2yafNTx7dis4yTZ7pvXdR,FgyP5KcfoQiiMrVqDUj9gVUsPSRGuUSr4bZ8XGHcU2Bx,FsYjzKvwwfgLbUfokkmwG1tFRLfURt9rXHMoaRJtGgGz,G9aEvyay1fAsfALZXDcCyExzbiJ8UfL9iemeTSSpHT8o,GVzECA5cCQndhhHjjSwTp3BUkRhmCP1of9GYDvhbtJ8x,GqYEVziKnUqfLRmhJMMWCZN5AcGXH36nzL9tR1Ju7v8q,HWaQBrzBsEG2H3wtsqWf3yyZwzedjfH6XsDVXkGukZsz"
+}

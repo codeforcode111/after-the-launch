@@ -1,0 +1,20 @@
+{
+  "U": 0,
+  "attempted": 0,
+  "check_revision": "pilot-20261202T08Z-1-500-all-r1",
+  "checked": 0,
+  "cohort_id": "pilot-20261202T08Z",
+  "commitment": "finalized",
+  "eligible": 0,
+  "h": 1,
+  "membership_sha": "13f81f63ab4a25dc38c17717f01a5dfe1af319007d68c025e21b61b6e30fba4e",
+  "method": "getMultipleAccounts",
+  "provider": "Solana mainnet public",
+  "request_at": null,
+  "response_at": null,
+  "revision": "pilot-20261202T08Z-1-5000-baseline_above-r1-dc3f5a4a4c6eda4a",
+  "rows": {},
+  "slot": null,
+  "status": "no_eligible_rows",
+  "strategy": "First ten eligible addresses in byte order"
+}

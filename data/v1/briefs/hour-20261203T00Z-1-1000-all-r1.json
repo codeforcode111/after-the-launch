@@ -1,0 +1,23 @@
+{
+  "A": 15,
+  "B": 5,
+  "N": 20,
+  "T": 1000,
+  "U": 0,
+  "as_of": "2026-12-03T01:01:12.771636+00:00",
+  "cohort_id": "hour-20261203T00Z",
+  "coverage": 1.0,
+  "h": 1,
+  "known_only": 0.75,
+  "lower": 0.75,
+  "median_change": -0.17981721385113558,
+  "membership_sha": "88c19fda747b066a00100454cbc127832439be7be05bca452d62099ac1af8138",
+  "pair_count": 20,
+  "provider": "cg-keyless",
+  "revision": "hour-20261203T00Z-1-1000-all-r1",
+  "source_hash": "26c0b73e5eeb99483f13619a1c051f22cc0919dd8e4717951430265c1c164085",
+  "t0": "2026-12-03T00:00:11.343679+00:00",
+  "universe": "all",
+  "upper": 0.75,
+  "version": 1
+}

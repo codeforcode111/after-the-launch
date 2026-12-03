@@ -1,0 +1,116 @@
+{
+  "body_sha256": "3b5e23c4374d596054e5d34e8131ff3b73f2586aa674afb6df7c88579f1215cd",
+  "error_class": null,
+  "field_path": "data[].attributes.reserve_in_usd",
+  "http_status": 200,
+  "id": 6,
+  "kind": "discovery",
+  "provider": "cg-keyless",
+  "readings": [
+    {
+      "address": "2Cm37UWoHwqsbjK4vRPqD4y45go7sd1bXGUxAMsufLDN",
+      "read_status": "ok",
+      "reserve_usd": 1583.1818
+    },
+    {
+      "address": "3e1iPvJTs6o4SfC3L92tVP7zLYEkdtDRyBVH9tsx3ooq",
+      "read_status": "ok",
+      "reserve_usd": 2105.3044
+    },
+    {
+      "address": "55egtsV5KmLjr9cv68EXKZdDrSzXd4z4rxzT17kMoMdD",
+      "read_status": "ok",
+      "reserve_usd": 1566.7754
+    },
+    {
+      "address": "6zps1pverKHG7mnPWnfuBgYkQekarTCNnNs2V6PNtWbo",
+      "read_status": "ok",
+      "reserve_usd": 559.4207
+    },
+    {
+      "address": "7ouYrUBoQtDhz5pX3zJbexScmh7QH86H47ZhqrcAVctS",
+      "read_status": "ok",
+      "reserve_usd": 13238.7228
+    },
+    {
+      "address": "8zng7U9t6eCwoJfHFvmutJrkAnafBvoeMqve7gz8XVQx",
+      "read_status": "ok",
+      "reserve_usd": 1567.5399
+    },
+    {
+      "address": "9wm1C4pJPiJEihQ8uasxSB57eb6Bm7VCV87D2U98n88p",
+      "read_status": "ok",
+      "reserve_usd": 1590.6271
+    },
+    {
+      "address": "C5eMmfxWaFLq6oA4gqNviR6E8QBnhFcHnPWLEoHpaaXB",
+      "read_status": "ok",
+      "reserve_usd": 2552.7642
+    },
+    {
+      "address": "CCt2zTXLh3j6tHAv69HaduKsrBqxuL63otfxRyGnTfzG",
+      "read_status": "ok",
+      "reserve_usd": 202.4248
+    },
+    {
+      "address": "CaLFhYHmJb5RThPPCE7q86nPX6ChsMuebC6Yz51s2MiT",
+      "read_status": "ok",
+      "reserve_usd": 1899.569
+    },
+    {
+      "address": "Dn3fpCorB9mBC2YDg93QXn4eqgQdAcJvPX9gfoADJq6w",
+      "read_status": "ok",
+      "reserve_usd": 17289.7166
+    },
+    {
+      "address": "EL9tUYspLRxqn8QMzPuFf7ueVbL3u838yeEbATTwM4h5",
+      "read_status": "ok",
+      "reserve_usd": 2093.4517
+    },
+    {
+      "address": "EiUXkwDgEqTjvGirGXLGjkYxri9pGbNU4WNbmERA15hj",
+      "read_status": "ok",
+      "reserve_usd": 1580.7236
+    },
+    {
+      "address": "FVHCjdpELZ9F14VD2vhttba2yafNTx7dis4yTZ7pvXdR",
+      "read_status": "ok",
+      "reserve_usd": 2673.9029
+    },
+    {
+      "address": "FgyP5KcfoQiiMrVqDUj9gVUsPSRGuUSr4bZ8XGHcU2Bx",
+      "read_status": "ok",
+      "reserve_usd": 1593.8632
+    },
+    {
+      "address": "FsYjzKvwwfgLbUfokkmwG1tFRLfURt9rXHMoaRJtGgGz",
+      "read_status": "ok",
+      "reserve_usd": 1569.89
+    },
+    {
+      "address": "G9aEvyay1fAsfALZXDcCyExzbiJ8UfL9iemeTSSpHT8o",
+      "read_status": "ok",
+      "reserve_usd": 1833.3339
+    },
+    {
+      "address": "GVzECA5cCQndhhHjjSwTp3BUkRhmCP1of9GYDvhbtJ8x",
+      "read_status": "ok",
+      "reserve_usd": 1721.0064
+    },
+    {
+      "address": "GqYEVziKnUqfLRmhJMMWCZN5AcGXH36nzL9tR1Ju7v8q",
+      "read_status": "ok",
+      "reserve_usd": 437.4472
+    },
+    {
+      "address": "HWaQBrzBsEG2H3wtsqWf3yyZwzedjfH6XsDVXkGukZsz",
+      "read_status": "ok",
+      "reserve_usd": 1571.8468
+    }
+  ],
+  "request_at": "2026-12-03T00:00:11.133907+00:00",
+  "requested_n": 0,
+  "response_at": "2026-12-03T00:00:11.343679+00:00",
+  "returned_n": 20,
+  "sanitized_url": "https://api.coingecko.com/api/v3/onchain/networks/solana/new_pools?page=1"
+}

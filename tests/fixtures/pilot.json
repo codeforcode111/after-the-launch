@@ -1,0 +1,322 @@
+{
+  "note": "Projected fields from the actual pilot. Hashes refer to private original response bytes.",
+  "cohort_id": "pilot-20261202T08Z",
+  "scheduled_at": "2026-12-02T08:46:03.998992+00:00",
+  "membership_sha": "13f81f63ab4a25dc38c17717f01a5dfe1af319007d68c025e21b61b6e30fba4e",
+  "events": [
+    {
+      "event": {
+        "id": 1,
+        "kind": "discovery",
+        "provider": "cg-keyless",
+        "sanitized_url": "https://api.coingecko.com/api/v3/onchain/networks/solana/new_pools?page=1",
+        "request_at": "2026-12-02T08:46:03.999152+00:00",
+        "response_at": "2026-12-02T08:46:04.199473+00:00",
+        "http_status": 200,
+        "body_sha256": "a07ff66712f59ee3e6d90f741c24b64262e96aa8c9c19d2183b080b68363307f",
+        "error_class": null,
+        "requested_n": 0,
+        "returned_n": 20
+      },
+      "rows": [
+        {
+          "attributes": {
+            "address": "AmV59RskRwt89emMnmasCQ2LhiBLVWSwyxe7Pjx4RGzT",
+            "reserve_in_usd": "964.642620304804",
+            "pool_created_at": "2026-12-02T08:45:05Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "EHN21SoDd3uSVFR5U3gWJUubRtVvaSq4oTBYL6Jvb16w",
+            "reserve_in_usd": "20471.5680361876",
+            "pool_created_at": "2026-12-02T08:45:03Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "9ZLioMrMw4jqcQbuBJTuquBTkcHfUhLSLnrtPKPA9Zn1",
+            "reserve_in_usd": "2009.8249",
+            "pool_created_at": "2026-12-02T08:44:52Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "DQuViTiHPmd8fetWaXHJw9SJvPDERbERXfwsKdqY2BCE",
+            "reserve_in_usd": "2045.4283",
+            "pool_created_at": "2026-12-02T08:44:51Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "Ec2roXkyHqT97UKJ4oEELaDn1jrREX4oWPMDka2hhb6b",
+            "reserve_in_usd": "653.8092",
+            "pool_created_at": "2026-12-02T08:44:50Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "ByHjoaAMdTrAuUHJWpGG9VwTrp8YCAU9b4jHymEmDon8",
+            "reserve_in_usd": "1572.86154153459",
+            "pool_created_at": "2026-12-02T08:44:49Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "J287dMjmHYe8gNexQ2pyrt21WinbNUKZ1zK7t3qpohvb",
+            "reserve_in_usd": "3515.1265",
+            "pool_created_at": "2026-12-02T08:44:48Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "GmCcrwFe5VmjAvuJ3rgaicU7StrH66ivJQbvbwmVfLpm",
+            "reserve_in_usd": "305.1953",
+            "pool_created_at": "2026-12-02T08:44:44Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "774BvMhWm6T64cQSW5Y7QozarPPrR7A8ZJ4sKy6pDk5T",
+            "reserve_in_usd": "1622.27083416027",
+            "pool_created_at": "2026-12-02T08:44:44Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "7BgqGagRaTrscLiACcsS7vbmzfuBbNAQfVoPwpBGRt6M",
+            "reserve_in_usd": "1952.1356",
+            "pool_created_at": "2026-12-02T08:44:43Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "9PFTp9hJeBPCrtkRKiDdyp9wpupqQQ5odwqCJFkbdaFZ",
+            "reserve_in_usd": "3004.84253632421",
+            "pool_created_at": "2026-12-02T08:44:41Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "eDHX7uGcAdxMxho6a2EP2sXQoWuNyXwEwiwBuiQ9Mrm",
+            "reserve_in_usd": "2401.4481",
+            "pool_created_at": "2026-12-02T08:44:37Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "4KkguLoadSwhuan34sn1VLY8rkXZCamUCecuGmxcmeLb",
+            "reserve_in_usd": "0.0000001462155844",
+            "pool_created_at": "2026-12-02T08:44:36Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "ChTPYoy4bbo47nCcuYAtYnvWdChkbMX9c8jisiBHrZeE",
+            "reserve_in_usd": "607.437",
+            "pool_created_at": "2026-12-02T08:44:31Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "GxZafWxJnAw3DXhYKcPYP7pfycRwWwBwxruKt7tNU8E9",
+            "reserve_in_usd": "2751.5461",
+            "pool_created_at": "2026-12-02T08:44:31Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "FXLRi4F7NYvVHVZ3d3u2pnKqpWtHwwT3YA1JT7D1kmvj",
+            "reserve_in_usd": "1079.1423",
+            "pool_created_at": "2026-12-02T08:44:30Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "CGmPNX1QGEKBqr2LTurzSfuWUfBW61h3okbMeoxnHrXp",
+            "reserve_in_usd": "1779.6619981244",
+            "pool_created_at": "2026-12-02T08:44:29Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "6utho37KyiB2oaDyoJTAqgxFbHn6uy3N9mavQHRJXpmS",
+            "reserve_in_usd": "137.245",
+            "pool_created_at": "2026-12-02T08:44:28Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "QdhcroJdiCvLvEw4NANggcRJrg1LBPAx5UjRYUVwvh4",
+            "reserve_in_usd": "0.0",
+            "pool_created_at": "2026-12-02T08:44:25Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "5hKztKtkP7vT5MSZt9ExDA5BQjQdk5bfcR5NpM2xk6QC",
+            "reserve_in_usd": "252.7332",
+            "pool_created_at": "2026-12-02T08:44:25Z"
+          }
+        }
+      ]
+    },
+    {
+      "event": {
+        "id": 2,
+        "kind": "multi",
+        "provider": "gt-keyless",
+        "sanitized_url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/4KkguLoadSwhuan34sn1VLY8rkXZCamUCecuGmxcmeLb,5hKztKtkP7vT5MSZt9ExDA5BQjQdk5bfcR5NpM2xk6QC,6utho37KyiB2oaDyoJTAqgxFbHn6uy3N9mavQHRJXpmS,774BvMhWm6T64cQSW5Y7QozarPPrR7A8ZJ4sKy6pDk5T,7BgqGagRaTrscLiACcsS7vbmzfuBbNAQfVoPwpBGRt6M,9PFTp9hJeBPCrtkRKiDdyp9wpupqQQ5odwqCJFkbdaFZ,9ZLioMrMw4jqcQbuBJTuquBTkcHfUhLSLnrtPKPA9Zn1,AmV59RskRwt89emMnmasCQ2LhiBLVWSwyxe7Pjx4RGzT,ByHjoaAMdTrAuUHJWpGG9VwTrp8YCAU9b4jHymEmDon8,CGmPNX1QGEKBqr2LTurzSfuWUfBW61h3okbMeoxnHrXp,ChTPYoy4bbo47nCcuYAtYnvWdChkbMX9c8jisiBHrZeE,DQuViTiHPmd8fetWaXHJw9SJvPDERbERXfwsKdqY2BCE,EHN21SoDd3uSVFR5U3gWJUubRtVvaSq4oTBYL6Jvb16w,Ec2roXkyHqT97UKJ4oEELaDn1jrREX4oWPMDka2hhb6b,FXLRi4F7NYvVHVZ3d3u2pnKqpWtHwwT3YA1JT7D1kmvj,GmCcrwFe5VmjAvuJ3rgaicU7StrH66ivJQbvbwmVfLpm,GxZafWxJnAw3DXhYKcPYP7pfycRwWwBwxruKt7tNU8E9,J287dMjmHYe8gNexQ2pyrt21WinbNUKZ1zK7t3qpohvb,QdhcroJdiCvLvEw4NANggcRJrg1LBPAx5UjRYUVwvh4,eDHX7uGcAdxMxho6a2EP2sXQoWuNyXwEwiwBuiQ9Mrm",
+        "request_at": "2026-12-02T08:46:14.203094+00:00",
+        "response_at": "2026-12-02T08:46:14.656989+00:00",
+        "http_status": 200,
+        "body_sha256": "a2398c11003e1c2cf03b7b998f8e3e130cc4bcf59397e430910aa6fbe6ee6aba",
+        "error_class": null,
+        "requested_n": 20,
+        "returned_n": 20
+      },
+      "rows": [
+        {
+          "attributes": {
+            "address": "4KkguLoadSwhuan34sn1VLY8rkXZCamUCecuGmxcmeLb",
+            "reserve_in_usd": "0.0000001462155844",
+            "pool_created_at": "2026-12-02T08:44:36Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "5hKztKtkP7vT5MSZt9ExDA5BQjQdk5bfcR5NpM2xk6QC",
+            "reserve_in_usd": "252.7332",
+            "pool_created_at": "2026-12-02T08:44:25Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "6utho37KyiB2oaDyoJTAqgxFbHn6uy3N9mavQHRJXpmS",
+            "reserve_in_usd": "135.1769",
+            "pool_created_at": "2026-12-02T08:44:28Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "774BvMhWm6T64cQSW5Y7QozarPPrR7A8ZJ4sKy6pDk5T",
+            "reserve_in_usd": "1622.27083416027",
+            "pool_created_at": "2026-12-02T08:44:44Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "7BgqGagRaTrscLiACcsS7vbmzfuBbNAQfVoPwpBGRt6M",
+            "reserve_in_usd": "3909.3229",
+            "pool_created_at": "2026-12-02T08:44:43Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "9PFTp9hJeBPCrtkRKiDdyp9wpupqQQ5odwqCJFkbdaFZ",
+            "reserve_in_usd": "2584.723",
+            "pool_created_at": "2026-12-02T08:44:41Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "9ZLioMrMw4jqcQbuBJTuquBTkcHfUhLSLnrtPKPA9Zn1",
+            "reserve_in_usd": "5950.0183",
+            "pool_created_at": "2026-12-02T08:44:52Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "AmV59RskRwt89emMnmasCQ2LhiBLVWSwyxe7Pjx4RGzT",
+            "reserve_in_usd": "673.1418",
+            "pool_created_at": "2026-12-02T08:45:05Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "ByHjoaAMdTrAuUHJWpGG9VwTrp8YCAU9b4jHymEmDon8",
+            "reserve_in_usd": "1499.9018",
+            "pool_created_at": "2026-12-02T08:44:49Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "CGmPNX1QGEKBqr2LTurzSfuWUfBW61h3okbMeoxnHrXp",
+            "reserve_in_usd": "1779.6619981244",
+            "pool_created_at": "2026-12-02T08:44:29Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "ChTPYoy4bbo47nCcuYAtYnvWdChkbMX9c8jisiBHrZeE",
+            "reserve_in_usd": "609.4842",
+            "pool_created_at": "2026-12-02T08:44:31Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "DQuViTiHPmd8fetWaXHJw9SJvPDERbERXfwsKdqY2BCE",
+            "reserve_in_usd": "1848.6406",
+            "pool_created_at": "2026-12-02T08:44:51Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "EHN21SoDd3uSVFR5U3gWJUubRtVvaSq4oTBYL6Jvb16w",
+            "reserve_in_usd": "42310.0404",
+            "pool_created_at": "2026-12-02T08:45:03Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "Ec2roXkyHqT97UKJ4oEELaDn1jrREX4oWPMDka2hhb6b",
+            "reserve_in_usd": "209.0122",
+            "pool_created_at": "2026-12-02T08:44:50Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "FXLRi4F7NYvVHVZ3d3u2pnKqpWtHwwT3YA1JT7D1kmvj",
+            "reserve_in_usd": "228.9562",
+            "pool_created_at": "2026-12-02T08:44:30Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "GmCcrwFe5VmjAvuJ3rgaicU7StrH66ivJQbvbwmVfLpm",
+            "reserve_in_usd": "136.3768",
+            "pool_created_at": "2026-12-02T08:44:44Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "GxZafWxJnAw3DXhYKcPYP7pfycRwWwBwxruKt7tNU8E9",
+            "reserve_in_usd": "3267.2529",
+            "pool_created_at": "2026-12-02T08:44:31Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "J287dMjmHYe8gNexQ2pyrt21WinbNUKZ1zK7t3qpohvb",
+            "reserve_in_usd": "3515.1265",
+            "pool_created_at": "2026-12-02T08:44:48Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "QdhcroJdiCvLvEw4NANggcRJrg1LBPAx5UjRYUVwvh4",
+            "reserve_in_usd": "0.0",
+            "pool_created_at": "2026-12-02T08:44:25Z"
+          }
+        },
+        {
+          "attributes": {
+            "address": "eDHX7uGcAdxMxho6a2EP2sXQoWuNyXwEwiwBuiQ9Mrm",
+            "reserve_in_usd": "102.12",
+            "pool_created_at": "2026-12-02T08:44:37Z"
+          }
+        }
+      ]
+    }
+  ]
+}

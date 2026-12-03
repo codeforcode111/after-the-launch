@@ -1,0 +1,15 @@
+{
+  "body_sha256": "3ef02528f1db5c0544a2a1ec221c2b0013cd2d6a0e62a5f73989d2f924c696be",
+  "error_class": null,
+  "field_path": "data.attributes.ohlcv_list",
+  "http_status": 200,
+  "id": 3,
+  "kind": "ohlcv",
+  "provider": "gt-keyless",
+  "readings": [],
+  "request_at": "2026-12-02T08:46:24.660660+00:00",
+  "requested_n": 0,
+  "response_at": "2026-12-02T08:46:25.120283+00:00",
+  "returned_n": 2,
+  "sanitized_url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/AmV59RskRwt89emMnmasCQ2LhiBLVWSwyxe7Pjx4RGzT/ohlcv/minute?aggregate=1&limit=5"
+}

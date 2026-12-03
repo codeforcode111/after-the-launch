@@ -1,0 +1,19 @@
+{
+  "U": 0,
+  "attempted": 0,
+  "check_revision": null,
+  "checked": 0,
+  "cohort_id": "pilot-20261202T08Z",
+  "commitment": "finalized",
+  "eligible": 0,
+  "h": 1,
+  "method": "getMultipleAccounts",
+  "provider": "Solana mainnet public",
+  "request_at": null,
+  "response_at": null,
+  "revision": "pilot-20261202T08Z-1-1000-baseline_above-r1-1857427b7c3e960f",
+  "rows": {},
+  "slot": null,
+  "status": "no_eligible_rows",
+  "strategy": "First ten eligible addresses in byte order"
+}
