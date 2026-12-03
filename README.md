@@ -2,7 +2,7 @@
  
 **Seven of 29 pools that started at $1000 or more read below it at the one-hour check.** We followed forty Solana pools; none lacked a one-hour reading. Check the denominator as well as the headline.
  
-[Open the live app](https://codeforcode111.github.io/after-the-launch/) · [Public source](https://github.com/codeforcode111/after-the-launch) · [Watch the 1:56 demo]([PUBLIC_VIDEO_URL])
+[Open the live app](https://codeforcode111.github.io/after-the-launch/) · [Public source](https://github.com/codeforcode111/after-the-launch) · [Watch the 1:56 demo](https://www.youtube.com/watch?v=0KXQzSowzR4)
  
 CoinGecko’s keyless Solana new-pools feed fixed the roster. GeckoTerminal supplied the keyless follow-up observations.
 
